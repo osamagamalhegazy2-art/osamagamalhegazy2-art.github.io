@@ -10,7 +10,7 @@
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     document.title = lang === 'ar' ? 'معرض مشاريع أسامه حجازي' : 'Osama Hegazy: projects';
     var h = '';
-    h += '<header class="pf-hero"><div class="pf-bar"><img class="pf-logo" src="ogh-logo.png" alt="OGH">' +
+    h += '<header class="pf-hero"><div class="pf-bar"><img class="pf-logo" src="5-ogh-logo.png" alt="OGH">' +
       '<div class="pf-toggle" role="group" aria-label="Language">' +
       '<button type="button" class="pf-lang" data-l="ar" aria-pressed="' + (lang === 'ar') + '">العربية</button>' +
       '<button type="button" class="pf-lang" data-l="en" aria-pressed="' + (lang === 'en') + '">EN</button></div></div>' +
