@@ -2,8 +2,8 @@ window.PF_DATA={
  "ar": {
   "title": "أسامه حجازي: برامج بتحل شغل حقيقي",
   "fact": "مطوّر برمجيات ومنشئ محتوى",
-  "intro": "برامج بنيتها لشغل يومي حقيقي في إدارة المجالس، وتحليل كرة القدم، وتنظيم القاعات. وتحت: ٣ أفكار جاية.",
-  "built": "الشغّال دلوقتي",
+  "intro": "برامج بنيتها لشغل يومي حقيقي في إدارة المجالس، وتحليل كرة القدم، وتنظيم القاعات. وتحت: فكرتين جايّين.",
+  "built": "المشاريع",
   "next": "جاي قريب",
   "nextIntro": "الأفكار دي لسه في مرحلة الدراسة. مفيش منها منتج جاهز.",
   "status": "الحالة",
@@ -15,6 +15,7 @@ window.PF_DATA={
     "n": 1,
     "name": "OGH Council Manager",
     "tag": "نظام إدارة المجالس",
+    "brief": "council-manager-brief.pdf",
     "desc": "برنامج ويب بواجهة عربية كاملة بيدير شغل أمانة المجالس من أول استلام الموضوع لحد المحضر المعتمد.",
     "facts": [
      {
@@ -42,6 +43,7 @@ window.PF_DATA={
     "n": 2,
     "name": "Touchline",
     "tag": "تحليل مباريات كرة القدم",
+    "brief": "touchline-brief.pdf",
     "desc": "برنامج ويندوز لمحللي الأداء: تشغّل فيديو المباراة وتوسّم الأحداث وتقص المقاطع وترسم عليها.",
     "facts": [
      {
@@ -87,6 +89,34 @@ window.PF_DATA={
      "بحث وعدّاد للمقاعد المتبقية",
      "طباعة أو حفظ PDF، وحفظ تلقائي للتنسيق"
     ]
+   },
+   {
+    "n": 4,
+    "name": "نظام متابعة الخريجين",
+    "tag": "متابعة الخريجين وملف الاعتماد",
+    "desc": "منظومة إلكترونية بالعربي بتجمع بيانات الخريجين في مكان واحد وتطلّع منها تقارير جاهزة لملف الاعتماد، بدل النماذج وملفات الإكسل المتفرقة.",
+    "brief": "graduate-tracking-brief.pdf",
+    "facts": [
+     {
+      "label": "الحالة",
+      "value": "مقترح: نبذة تعريفية جاهزة للعرض على الكليات"
+     },
+     {
+      "label": "المنصة",
+      "value": "ويب، بالعربي"
+     },
+     {
+      "label": "لمين",
+      "value": "وحدات متابعة الخريجين في الكليات"
+     }
+    ],
+    "bullets": [
+     "قاعدة بيانات للخريجين: سجل محدَّث لكل دفعة",
+     "استبيانات جاهزة على مقاييس الاعتماد",
+     "متابعة التوظيف والدراسات العليا",
+     "تقارير اعتماد تطلع من النظام مباشرة",
+     "أول خطوة: تجربة على كلية واحدة ودفعة واحدة"
+    ]
    }
   ],
   "ideas": [
@@ -97,19 +127,12 @@ window.PF_DATA={
     "value": "فكرة"
    },
    {
-    "n": 6,
-    "name": "متابعة الخريجين",
-    "detail": "أداة بسيطة بتخلي الكلية تفضل على اتصال بخريجيها وتتابع مسارهم.",
-    "value": "فكرة"
-   },
-   {
     "n": 7,
     "name": "جدول الامتحانات",
     "detail": "تنظيم جداول الامتحانات وتوزيع القاعات من غير تعارض.",
     "value": "فكرة"
    }
   ],
-  "closing": "الأوصاف عامة ومن غير بيانات داخلية.",
   "eyebrow": "مطوّر برمجيات",
   "h1a": "برامج بتتبني",
   "h1b": "لشغل حقيقي.",
@@ -117,6 +140,7 @@ window.PF_DATA={
   "cta1": "تواصل معايا",
   "cta2": "شوف المشاريع",
   "soon": "قريباً",
+  "briefCta": "افتح النبذة التعريفية (PDF)",
   "ctaTitle": "عندك فكرة أو شغل محتاج برنامج؟",
   "ctaText": "احكيلي عن اللي محتاجه، ونشوف سوا إزاي يتحول لأداة تشتغل.",
   "ctaBtn": "ابعتلي رسالة",
@@ -125,8 +149,8 @@ window.PF_DATA={
  "en": {
   "title": "Osama Hegazy: software for real work",
   "fact": "Software developer and content creator",
-  "intro": "Tools I built for daily work in council management, football analysis and room planning. Three new ideas are listed at the end.",
-  "built": "Built and running",
+  "intro": "Tools I built for daily work in council management, football analysis and room planning. Two new ideas are listed at the end.",
+  "built": "Projects",
   "next": "Coming next",
   "nextIntro": "These are still at the idea stage. None is a finished product.",
   "projects": [
@@ -134,6 +158,7 @@ window.PF_DATA={
     "n": 1,
     "name": "OGH Council Manager",
     "tag": "Council management system",
+    "brief": "council-manager-brief.pdf",
     "desc": "A web app with a full Arabic interface that runs a councils secretariat, from receiving a topic to the approved minutes.",
     "facts": [
      {
@@ -161,6 +186,7 @@ window.PF_DATA={
     "n": 2,
     "name": "Touchline",
     "tag": "Football match analysis",
+    "brief": "touchline-brief.pdf",
     "desc": "A Windows app for performance analysts: play match video, tag events, cut clips and draw on the footage.",
     "facts": [
      {
@@ -206,6 +232,34 @@ window.PF_DATA={
      "Search and a count of remaining seats",
      "Print or save as PDF, layout saved automatically"
     ]
+   },
+   {
+    "n": 4,
+    "name": "Graduate tracking system",
+    "tag": "Graduate records and accreditation",
+    "desc": "An Arabic web system that keeps graduate records in one place and produces accreditation-ready reports, instead of scattered forms and Excel files.",
+    "brief": "graduate-tracking-brief.pdf",
+    "facts": [
+     {
+      "label": "Status",
+      "value": "Proposal: brief ready to present to colleges"
+     },
+     {
+      "label": "Platform",
+      "value": "Web, in Arabic"
+     },
+     {
+      "label": "For",
+      "value": "Graduate follow-up units at colleges"
+     }
+    ],
+    "bullets": [
+     "A graduate database with an up-to-date record for each cohort",
+     "Ready-made surveys mapped to accreditation standards",
+     "Employment and postgraduate tracking",
+     "Accreditation reports straight from the system",
+     "First step: a pilot on one college and one cohort"
+    ]
    }
   ],
   "ideas": [
@@ -216,19 +270,12 @@ window.PF_DATA={
     "value": "Idea"
    },
    {
-    "n": 6,
-    "name": "Graduate tracking",
-    "detail": "A simple tool that helps a faculty stay in touch with its graduates and follow their paths.",
-    "value": "Idea"
-   },
-   {
     "n": 7,
     "name": "Exam timetable",
     "detail": "Plan exam schedules and room allocation without clashes.",
     "value": "Idea"
    }
   ],
-  "closing": "Descriptions are general and carry no internal data.",
   "eyebrow": "Software developer",
   "h1a": "Software built",
   "h1b": "for real work.",
@@ -236,6 +283,7 @@ window.PF_DATA={
   "cta1": "Get in touch",
   "cta2": "See the projects",
   "soon": "Coming soon",
+  "briefCta": "Open the brief (PDF, Arabic)",
   "ctaTitle": "Have an idea or a job that needs software?",
   "ctaText": "Tell me what you need and we will work out how to turn it into a tool that runs.",
   "ctaBtn": "Send me a message",

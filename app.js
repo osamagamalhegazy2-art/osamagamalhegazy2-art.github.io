@@ -21,20 +21,23 @@
       '<a class="pf-btn pf-btn-ghost" href="#pf-projects" data-scroll>' + esc(t.cta2) + '</a></div></header>';
     h += '<section id="pf-projects" class="pf-section"><h2 class="pf-h2 pf-rv">' + esc(t.built) + '</h2><div class="pf-grid">';
     t.projects.forEach(function (p, i) {
-      h += '<article class="pf-card pf-rv"' + d(i * .12) + '><div class="pf-top"><span class="pf-num">' + ('0' + p.n).slice(-2) + '</span><span class="pf-tag">' + esc(p.tag) + '</span></div>' +
+      var tag = p.brief ? 'a' : 'article';
+      h += '<' + tag + ' class="pf-card pf-rv' + (p.brief ? ' pf-card-link' : '') + '"' +
+        (p.brief ? ' href="' + esc(p.brief) + '" target="_blank" rel="noopener"' : '') + d(i * .12) +
+        '><div class="pf-top"><span class="pf-num">' + ('0' + p.n).slice(-2) + '</span><span class="pf-tag">' + esc(p.tag) + '</span></div>' +
         '<h3 class="pf-name" dir="auto">' + esc(p.name) + '</h3><p class="pf-p">' + esc(p.desc) + '</p><dl class="pf-facts">';
       p.facts.forEach(function (f) { h += '<div><dt>' + esc(f.label) + '</dt><dd>' + esc(f.value) + '</dd></div>'; });
       h += '</dl>';
       if (p.bullets.length) { h += '<ul class="pf-bul">'; p.bullets.forEach(function (b) { h += '<li>' + esc(b) + '</li>'; }); h += '</ul>'; }
-      h += '</article>';
+      if (p.brief) { h += '<span class="pf-brief">' + esc(t.briefCta) + ' <span aria-hidden="true">\u2197</span></span>'; }
+      h += '</' + tag + '>';
     });
     h += '</div></section><section class="pf-section"><h2 class="pf-h2 pf-rv">' + esc(t.next) + '</h2><p class="pf-lead pf-rv">' + esc(t.nextIntro) + '</p><div class="pf-ideas">';
     t.ideas.forEach(function (x, k) {
       h += '<div class="pf-idea pf-rv"' + d(k * .14) + '><span class="pf-soon">' + esc(t.soon) + '</span><h3 class="pf-iname">' + esc(x.name) + '</h3><p class="pf-idesc">' + esc(x.detail) + '</p></div>';
     });
     h += '</div></section><section class="pf-final pf-rv"><h2 class="pf-fh">' + esc(t.ctaTitle) + '</h2><p class="pf-fp">' + esc(t.ctaText) + '</p>' +
-      '<a class="pf-btn pf-btn-main" href="' + WA + '" target="_blank" rel="noopener">' + esc(t.ctaBtn) + '</a></section>' +
-      '<footer class="pf-foot">' + esc(t.closing) + '</footer>';
+      '<a class="pf-btn pf-btn-main" href="' + WA + '" target="_blank" rel="noopener">' + esc(t.ctaBtn) + '</a></section>';
     app.innerHTML = h;
     reveal();
   }

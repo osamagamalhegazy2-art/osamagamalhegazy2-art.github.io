@@ -8,7 +8,6 @@ body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;co
 .pf-facts>div{display:grid;grid-template-columns:minmax(70px,110px) 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--ds-hairline)}
 .pf-facts dt{color:var(--ds-ink-2);font-size:13px}.pf-facts dd{margin:0;font-weight:600}
 .pf-bul{margin:6px 0 0;padding-inline-start:20px}.pf-bul li{margin:4px 0}
-.pf-foot{color:var(--ds-ink-2);font-size:13px;padding:8px 0}
 html,body{margin:0;min-height:100%}
 body{background:var(--ds-page)}
 :root { --pf-orange: #f28c28; --pf-black: #141112; }
@@ -45,7 +44,7 @@ body{background:var(--ds-page)}
 .pf-final { background: var(--pf-black); color: #fff; border-radius: 24px; padding: 36px 24px; text-align: center; margin-bottom: 24px; background-image: radial-gradient(circle at 15% 100%, rgba(242,140,40,.25), transparent 55%); }
 .pf-fh { margin: 0 0 10px; font-family: var(--ds-font-display, inherit); font-weight: 400; font-size: 26px; line-height: 1.3; }
 .pf-fp { margin: 0 0 22px; color: rgba(255,255,255,.78); }
-@media (min-width: 768px) { .pf-hero { padding: 28px 48px 56px; } .pf-h1 { font-size: 64px; } .pf-ideas { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 768px) { .pf-hero { padding: 28px 48px 56px; } .pf-h1 { font-size: 64px; } .pf-ideas { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); } }
 @media (min-width: 900px) { .pf-grid { grid-template-columns: 1fr 1fr; } }
 
 .pf-logo { height: 40px; width: auto; display: block; }
@@ -93,3 +92,9 @@ body{background:var(--ds-page)}
 .pf-final.pf-rv.pf-in { animation: pf-up .85s cubic-bezier(.2,.8,.2,1) backwards, pf-bgmove 10s ease-in-out infinite; }
 html,body{overflow-x:clip}
 .pf-hero, .pf-final { overflow: hidden; }
+
+/* project cards that open their own brief */
+a.pf-card { display: block; position: relative; padding-bottom: 58px; color: inherit; text-decoration: none; cursor: pointer; }
+.pf-brief { position: absolute; inset-inline-start: 22px; bottom: 20px; display: inline-flex; align-items: center; gap: 6px; margin: 0; font-weight: 600; font-size: 14px; color: var(--pf-orange); border-bottom: 2px solid rgba(242,140,40,.35); padding-bottom: 2px; transition: border-color .25s ease, gap .25s ease; }
+a.pf-card:hover .pf-brief { border-bottom-color: var(--pf-orange); gap: 10px; }
+a.pf-card:focus-visible { outline: 3px solid var(--pf-orange); outline-offset: 3px; }
