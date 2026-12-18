@@ -117,6 +117,34 @@ window.PF_DATA={
      "تقارير اعتماد تطلع من النظام مباشرة",
      "أول خطوة: تجربة على كلية واحدة ودفعة واحدة"
     ]
+   },
+   {
+    "n": 5,
+    "name": "مسجل التلاوة",
+    "tag": "تسجيل التلاوة وتنقية الصوت",
+    "brief": "tilawa-brief.pdf",
+    "desc": "تطبيق أندرويد عربي لتسجيل التلاوة: تسجيل أو استيراد ملف صوتي، وتنقية الضوضاء والصمت ومستوى الصوت، وحفظ الملف جاهزًا من غير كمبيوتر ومن غير إنترنت.",
+    "facts": [
+     {
+      "label": "الحالة",
+      "value": "نسخة شغّالة على أندرويد"
+     },
+     {
+      "label": "المنصة",
+      "value": "أندرويد، من غير إنترنت"
+     },
+     {
+      "label": "لمين",
+      "value": "اللي بيسجّلوا تلاوة ويحتاجوا ملف نضيف"
+     }
+    ],
+    "bullets": [
+     "تسجيل من الميكروفون مع إيقاف مؤقت وتسمية",
+     "استيراد ملف صوتي موجود بدل التسجيل من الأول",
+     "تنقية الضوضاء وتقطيع الصمت وضبط مستوى الصوت",
+     "صدى بأربع درجات: من غير، خفيف، متوسط، واسع",
+     "مقارنة الأصل والمنقّى قبل الحفظ في مجلد التنزيلات"
+    ]
    }
   ],
   "ideas": [
@@ -259,6 +287,34 @@ window.PF_DATA={
      "Employment and postgraduate tracking",
      "Accreditation reports straight from the system",
      "First step: a pilot on one college and one cohort"
+    ]
+   },
+   {
+    "n": 5,
+    "name": "Tilawa Recorder",
+    "tag": "Recitation recording and cleanup",
+    "brief": "tilawa-brief.pdf",
+    "desc": "An Arabic Android app for recording Quran recitation: record or import a file, clean the noise, silence and level, and save a ready file with no computer and no internet.",
+    "facts": [
+     {
+      "label": "Status",
+      "value": "Working build on Android"
+     },
+     {
+      "label": "Platform",
+      "value": "Android, fully offline"
+     },
+     {
+      "label": "For",
+      "value": "People who record recitation and need a clean file"
+     }
+    ],
+    "bullets": [
+     "Record from the phone mic with pause and naming",
+     "Import an existing audio file instead of recording",
+     "Noise reduction, silence trimming and loudness levelling",
+     "Echo in four depths: none, light, medium, wide",
+     "Compare original and cleaned before saving to Downloads"
     ]
    }
   ],
