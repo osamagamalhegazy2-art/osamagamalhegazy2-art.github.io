@@ -145,6 +145,34 @@ window.PF_DATA={
      "صدى بأربع درجات: من غير، خفيف، متوسط، واسع",
      "مقارنة الأصل والمنقّى قبل الحفظ في مجلد التنزيلات"
     ]
+   },
+   {
+    "n": 6,
+    "name": "أداة تصميم OGH",
+    "tag": "تصميم إعلانات وأجندات الفعاليات",
+    "brief": "design-tool-brief.pdf",
+    "desc": "أداة ملف واحد بتشتغل من غير إنترنت، اتعملت لشغل مكتب العلاقات الدولية بجامعة القاهرة: تستورد الإعلان من Word أو Excel أو الأجندة من PDF، تختار من ٦٥ قالب، وتصدّر بوستر A4 بالإنجليزي جاهز للطباعة. الواجهة عربي وإنجليزي.",
+    "facts": [
+     {
+      "label": "الحالة",
+      "value": "نسخة شغّالة، مستخدمة في شغل المكتب"
+     },
+     {
+      "label": "المنصة",
+      "value": "ملف واحد في المتصفح، من غير إنترنت"
+     },
+     {
+      "label": "لمين",
+      "value": "مكاتب العلاقات الدولية والمنح في الجامعات"
+     }
+    ],
+    "bullets": [
+     "الواجهة عربي وإنجليزي، والبوستر نفسه بيطلع إنجليزي دايمًا",
+     "استيراد الإعلان من Word أو Excel، والأجندة من PDF، أو كتابة كل حاجة يدويًا",
+     "٦٥ قالب: إعلانات عامة، منح للطلاب وأعضاء هيئة التدريس، وأجندات فعاليات",
+     "تعديل الألوان والخطوط وأحجام النص وترتيب الأقسام لكل قالب",
+     "تصدير PNG أو PDF أو Word أو طباعة A4، ومشاريع محفوظة مع نسخة احتياطية"
+    ]
    }
   ],
   "ideas": [
@@ -315,6 +343,34 @@ window.PF_DATA={
      "Noise reduction, silence trimming and loudness levelling",
      "Echo in four depths: none, light, medium, wide",
      "Compare original and cleaned before saving to Downloads"
+    ]
+   },
+   {
+    "n": 6,
+    "name": "OGH Design Tool",
+    "tag": "Announcement and agenda posters",
+    "brief": "design-tool-brief.pdf",
+    "desc": "A single offline file built for the International Relations Office at Cairo University: import an announcement from Word or Excel, or an agenda from PDF, pick from 65 templates and export a print-ready English A4 poster. Interface in Arabic and English.",
+    "facts": [
+     {
+      "label": "Status",
+      "value": "Working build, used in the office's work"
+     },
+     {
+      "label": "Platform",
+      "value": "One file in the browser, works offline"
+     },
+     {
+      "label": "For",
+      "value": "International-relations and grants offices at universities"
+     }
+    ],
+    "bullets": [
+     "Bilingual interface (Arabic and English); the poster itself always comes out in English",
+     "Import an announcement from Word or Excel, an agenda from PDF, or type it all in",
+     "65 templates: general announcements, student and staff grants, event agendas",
+     "Colour, font, text size and section order adjustable per template",
+     "Export PNG, PDF, Word or print A4; projects saved with a backup"
     ]
    }
   ],
